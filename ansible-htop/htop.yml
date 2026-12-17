@@ -1,0 +1,8 @@
+---
+- name: Run htop command
+  hosts: all
+  become: yes
+
+  tasks:
+    - name: Execute htop
+      command: htop
